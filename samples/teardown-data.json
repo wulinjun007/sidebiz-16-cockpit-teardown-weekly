@@ -1,0 +1,779 @@
+{
+ "note": "评分对象是「公开资料里能看到的交互」，不是车本身；没写的项目不等于车上没有。",
+ "systems": [
+  {
+   "id": "ex30",
+   "name": "Volvo EX30",
+   "ver": "美国站在线支持文章（2024-01 至 2026-05 更新），Google 车载系统",
+   "basis": "基于公开资料"
+  },
+  {
+   "id": "ps2",
+   "name": "Polestar 2",
+   "ver": "美国站 2025 款在线手册，Google 车载系统",
+   "basis": "基于公开资料"
+  },
+  {
+   "id": "demo",
+   "name": "示例车机（虚构）",
+   "ver": "自拟数据，只用来演示评分卡怎么用",
+   "basis": "示例"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "nav",
+   "name": "导航设目的地",
+   "ctx": "行驶中或出发前"
+  },
+  {
+   "id": "climate",
+   "name": "空调调节",
+   "ctx": "行驶中"
+  },
+  {
+   "id": "voice",
+   "name": "语音唤醒",
+   "ctx": "行驶中"
+  },
+  {
+   "id": "park",
+   "name": "泊车影像",
+   "ctx": "低速 / 倒车"
+  },
+  {
+   "id": "ota",
+   "name": "OTA 通知与安装",
+   "ctx": "驻车"
+  }
+ ],
+ "records": {
+  "ex30.nav": {
+   "steps": [
+    {
+     "a": "点底栏「应用库」图标",
+     "kind": "tap",
+     "src": "volvo_ex30_dest",
+     "q": "Press the app library symbol in the bottom bar and open Google Maps."
+    },
+    {
+     "a": "在应用库里找到并打开 Google 地图",
+     "kind": "find",
+     "src": "volvo_ex30_dest",
+     "q": "Press the app library symbol in the bottom bar and open Google Maps."
+    },
+    {
+     "a": "在搜索框输入地址",
+     "kind": "type",
+     "src": "volvo_ex30_dest",
+     "q": "Enter an address or destination in the search field.",
+     "glances": 5
+    },
+    {
+     "a": "在推荐和备选路线里选一条",
+     "kind": "find",
+     "src": "volvo_ex30_dest",
+     "q": "Select your preferred route."
+    },
+    {
+     "a": "点「开始」",
+     "kind": "tap",
+     "src": "volvo_ex30_dest",
+     "q": "Select start."
+    }
+   ],
+   "voice": [
+    {
+     "t": "手册写明可用语音找目的地",
+     "src": "volvo_ex30_dest",
+     "q": "Find your destination using the search field or a voice command."
+    },
+    {
+     "t": "方向盘右侧有麦克风物理键",
+     "src": "volvo_ex30_voice",
+     "q": "pressing the microphone button on the right-hand side of the steering wheel"
+    }
+   ],
+   "exc": [],
+   "hl": "语音和方向盘物理键都能替代整条触控路径。",
+   "issue": "触控路径要先进应用库再找地图，比把地图放在首页多一步（判断）。",
+   "fix": "把最近目的地放进上下文栏，行驶中优先给语音入口（建议）。"
+  },
+  "ps2.nav": {
+   "steps": [
+    {
+     "a": "在主页或应用视图打开地图",
+     "kind": "find",
+     "src": "polestar2_dest",
+     "q": "Open Maps in Home view or App view"
+    },
+    {
+     "a": "在搜索框输入地址",
+     "kind": "type",
+     "src": "polestar2_dest",
+     "q": "Enter an address or location in the search field.",
+     "glances": 5
+    },
+    {
+     "a": "系统给出路线（蓝色），备选为灰色",
+     "kind": "auto",
+     "src": "polestar2_dest",
+     "q": "A route is suggested and shown in blue on the map."
+    },
+    {
+     "a": "仪表和语音导航开始",
+     "kind": "auto",
+     "src": "polestar2_dest",
+     "q": "Instructions in the instrument panel and voice guidance"
+    }
+   ],
+   "branch": [
+    {
+     "a": "想换路线：点路线总览图标再选",
+     "kind": "find",
+     "src": "polestar2_dest",
+     "q": "tap the icon for route overview and select an alternative route"
+    }
+   ],
+   "voice": [
+    {
+     "t": "手册写明地图可用 Gemini 语音控制",
+     "src": "polestar2_dest",
+     "q": "Maps can also be voice-controlled using Google Gemini"
+    },
+    {
+     "t": "听不懂时会告诉用户",
+     "src": "polestar2_voice",
+     "q": "will notify the user that it did not understand the instructions"
+    },
+    {
+     "t": "写明弱网会减少可用功能",
+     "src": "polestar2_voice",
+     "q": "Poor connection may restrict the number of functions available."
+    }
+   ],
+   "exc": [
+    {
+     "t": "写明信号差时语音可用功能变少",
+     "src": "polestar2_voice",
+     "q": "Poor connection may restrict the number of functions available."
+    },
+    {
+     "t": "提醒第三方地图的功能可能变化",
+     "src": "polestar2_dest",
+     "q": "Availability, design and functionality may change or vary."
+    }
+   ],
+   "gap": "手册没写是否需要点「开始」，第 4 步按原文记为自动开始，待查证。",
+   "hl": "Home 视图就有地图，触控路径比进应用库短。",
+   "issue": "是否需要确认开始，公开资料没写清（资料缺口）。",
+   "fix": "周刊里把这一步标为待查证，补到店或官方视频再确认（建议）。"
+  },
+  "ex30.climate": {
+   "steps": [
+    {
+     "a": "点底栏风扇图标进入空调",
+     "kind": "tap",
+     "src": "volvo_ex30_climate",
+     "q": "Press the fan symbol in the bottom bar and go to Climate."
+    },
+    {
+     "a": "选「手动」",
+     "kind": "find",
+     "src": "volvo_ex30_climate",
+     "q": "Select Manual."
+    },
+    {
+     "a": "选出风方向",
+     "kind": "find",
+     "src": "volvo_ex30_climate",
+     "q": "Choose your preferred airflow direction and the fan power level."
+    },
+    {
+     "a": "选风量档位",
+     "kind": "find",
+     "src": "volvo_ex30_climate",
+     "q": "Choose your preferred airflow direction and the fan power level."
+    }
+   ],
+   "voice": [],
+   "exc": [],
+   "gap": "所引页面没写语音调空调和异常提示，不等于车上没有。",
+   "hl": "底栏常驻风扇入口，任何页面都能一步进空调。",
+   "issue": "手动风向和风量要进二级视图再选，行驶中至少 3 次看屏（判断）。",
+   "fix": "把风量做成底栏的直接调节，二级视图留给不常用项（建议）。"
+  },
+  "ps2.climate": {
+   "steps": [
+    {
+     "a": "拖动温度控件，或点 + / −",
+     "kind": "drag",
+     "src": "polestar2_display",
+     "q": "drag the control to the desired temperature"
+    }
+   ],
+   "voice": [
+    {
+     "t": "Gemini 可控制空调",
+     "src": "polestar2_voice",
+     "q": "use your voice to control a range of functions, e.g. the climate control system"
+    },
+    {
+     "t": "听不懂时会告诉用户",
+     "src": "polestar2_voice",
+     "q": "will notify the user that it did not understand the instructions"
+    }
+   ],
+   "exc": [
+    {
+     "t": "戴手套可能触控无响应",
+     "src": "polestar2_display",
+     "q": "Wearing gloves can limit or prevent touchscreen response."
+    }
+   ],
+   "gap": "温度控件是否常驻屏幕，本页没写，待查证。",
+   "hl": "主副驾可同时操作屏幕调各自温度。",
+   "issue": "拖动控件需要看着手指落点，冬天戴手套时会失效（判断 + 手册原文）。",
+   "fix": "温度保留实体或方向盘快捷调节（建议）。"
+  },
+  "ex30.voice": {
+   "steps": [
+    {
+     "a": "说 “Ok Google” 或 “Hey Google”",
+     "kind": "voice",
+     "src": "volvo_ex30_voice",
+     "q": "Say \"Ok Google\" or \"Hey Google\" to activate Google Assistant."
+    },
+    {
+     "a": "助手确认正在听",
+     "kind": "auto",
+     "src": "volvo_ex30_voice",
+     "q": "The assistant confirms that it's listening."
+    },
+    {
+     "a": "用日常说法下指令",
+     "kind": "voice",
+     "src": "volvo_ex30_voice",
+     "q": "Speak or give instructions to the digital assistant using everyday phrases."
+    }
+   ],
+   "voice": [
+    {
+     "t": "唤醒词",
+     "src": "volvo_ex30_voice",
+     "q": "Say \"Ok Google\" or \"Hey Google\" to activate Google Assistant."
+    },
+    {
+     "t": "方向盘物理键唤醒",
+     "src": "volvo_ex30_voice",
+     "q": "pressing the microphone button on the right-hand side of the steering wheel"
+    },
+    {
+     "t": "不需要固定指令",
+     "src": "volvo_ex30_voice",
+     "q": "just speak or give instructions to it using everyday phrases"
+    },
+    {
+     "t": "写明不是所有语言都可用",
+     "src": "volvo_ex30_voice",
+     "q": "Google Assistant isn't available in every language yet."
+    }
+   ],
+   "exc": [
+    {
+     "t": "语言不可用时的说明",
+     "src": "volvo_ex30_voice",
+     "q": "Google Assistant isn't available in every language yet."
+    },
+    {
+     "t": "个性化功能需要联网",
+     "src": "volvo_ex30_voice",
+     "q": "more personalized when the vehicle is online"
+    }
+   ],
+   "hl": "唤醒词、方向盘键、屏幕三个入口。",
+   "issue": "听错或没听清时怎么反馈，本页没写（资料缺口）。",
+   "fix": "周刊补一条「打断 / 纠错」流程图，来源找官方视频（建议）。"
+  },
+  "ps2.voice": {
+   "steps": [
+    {
+     "a": "唤醒助手（本页没写唤醒方式）",
+     "kind": "voice",
+     "src": "polestar2_voice",
+     "q": null
+    },
+    {
+     "a": "用自然语言说出需求",
+     "kind": "voice",
+     "src": "polestar2_voice",
+     "q": "The Assistant understands natural speech, i.e., no knowledge of specific commands is needed"
+    }
+   ],
+   "voice": [
+    {
+     "t": "自然语言，不用记指令",
+     "src": "polestar2_voice",
+     "q": "no knowledge of specific commands is needed"
+    },
+    {
+     "t": "听不懂时会告诉用户",
+     "src": "polestar2_voice",
+     "q": "will notify the user that it did not understand the instructions"
+    },
+    {
+     "t": "写明弱网会减少可用功能",
+     "src": "polestar2_voice",
+     "q": "Poor connection may restrict the number of functions available."
+    }
+   ],
+   "exc": [
+    {
+     "t": "信号差时功能受限",
+     "src": "polestar2_voice",
+     "q": "Poor connection may restrict the number of functions available."
+    },
+    {
+     "t": "需要联网",
+     "src": "polestar2_voice",
+     "q": "Requires Internet connection."
+    }
+   ],
+   "gap": "唤醒方式（唤醒词 / 方向盘键）本页没写，待查证。",
+   "hl": "明确写了「听不懂会告诉你」和弱网限制。",
+   "issue": "唤醒入口在所引页面看不到（资料缺口）。",
+   "fix": "按「入口 – 确认 – 执行 – 纠错」四格补齐语音流程（建议）。"
+  },
+  "ex30.park": {
+   "steps": [
+    {
+     "a": "减速停车时自动弹出泊车视图",
+     "kind": "auto",
+     "src": "volvo_ex30_park",
+     "q": "The parking view often appears automatically when you slow down to park"
+    }
+   ],
+   "branch": [
+    {
+     "a": "手动：在上下文栏点相机应用",
+     "kind": "tap",
+     "src": "volvo_ex30_park",
+     "q": "Find the camera app in the contextual bar to open the parking view."
+    },
+    {
+     "a": "双指调 3D 视角",
+     "kind": "drag",
+     "src": "volvo_ex30_park",
+     "q": "You can adjust the 3D view by changing the angle using your fingers."
+    },
+    {
+     "a": "点 3D 图标回正视角",
+     "kind": "tap",
+     "src": "volvo_ex30_park",
+     "q": "You can always recenter the view by pressing the 3D view symbol."
+    }
+   ],
+   "voice": null,
+   "exc": [
+    {
+     "t": "停好车或超过一定车速自动关闭",
+     "src": "volvo_ex30_park",
+     "q": "The parking view closes automatically when you are parked or driving above a certain speed."
+    },
+    {
+     "t": "离障碍越近，颜色越红、声音越急",
+     "src": "volvo_ex30_park",
+     "q": "These alerts escalate the closer you are to a detected obstacle."
+    },
+    {
+     "t": "写明探测能力有局限",
+     "src": "volvo_ex30_park",
+     "q": "The vehicle's obstacle and distance detection capabilities have limitations."
+    },
+    {
+     "t": "部分功能取决于挡位",
+     "src": "volvo_ex30_park",
+     "q": "The availability of certain features depends on your gear selection."
+    },
+    {
+     "t": "可临时静音提示音",
+     "src": "volvo_ex30_park",
+     "q": "You can turn the parking support sounds off by pressing the mute button"
+    }
+   ],
+   "hl": "自动弹出 + 自动关闭，告警按距离分级。",
+   "issue": "「often appears automatically」意味着有时要手动开，什么情况下不弹没写（判断）。",
+   "fix": "把不自动弹出的条件写进状态表（建议）。"
+  },
+  "ps2.park": {
+   "steps": [
+    {
+     "a": "挂倒挡自动打开，显示画中画",
+     "kind": "auto",
+     "src": "polestar2_park",
+     "q": "automatically activated when reverse gear is engaged"
+    }
+   ],
+   "branch": [
+    {
+     "a": "手动：点中控屏顶部的功能按钮",
+     "kind": "tap",
+     "src": "polestar2_park",
+     "q": "Activate the Park Assist Camera using this button in the top section of the center display."
+    },
+    {
+     "a": "屏幕显示 360° 视图",
+     "kind": "auto",
+     "src": "polestar2_park",
+     "q": "The screen will then display a 360° view."
+    }
+   ],
+   "voice": null,
+   "exc": [
+    {
+     "t": "按钮指示灯亮表示已开启",
+     "src": "polestar2_park",
+     "q": "Illuminated button indicator light – the function is activated."
+    }
+   ],
+   "hl": "倒挡自动开，手动入口固定在屏幕顶部。",
+   "issue": "所引页面的异常说明比 EX30 少（只看这一页）。",
+   "fix": "补抓轨迹线和告警两页再评（建议）。"
+  },
+  "ex30.ota": {
+   "steps": [
+    {
+     "a": "首次：在手机 App 同意 OTA（车机上不能开）",
+     "kind": "tap",
+     "src": "volvo_ex30_ota",
+     "q": "You cannot enable updates or consent to them via the vehicle display."
+    },
+    {
+     "a": "车辆自动下载，并提示可安装",
+     "kind": "auto",
+     "src": "volvo_ex30_ota",
+     "q": "the vehicle will automatically download the updates and tell you when they can be installed"
+    },
+    {
+     "a": "挂 P 挡并解开安全带后，车机才弹通知",
+     "kind": "auto",
+     "src": "volvo_ex30_ota",
+     "q": "The notification only appears in the display when you put the vehicle into P and unbuckle your seat belt."
+    },
+    {
+     "a": "自己点开始安装",
+     "kind": "tap",
+     "src": "volvo_ex30_ota",
+     "q": "You need to start the installation yourself"
+    },
+    {
+     "a": "安装期间不能用车",
+     "kind": "wait",
+     "src": "volvo_ex30_ota",
+     "q": "You can't access or use your vehicle while a software update is installing."
+    }
+   ],
+   "voice": null,
+   "exc": [
+    {
+     "t": "电量约 50% 以上",
+     "src": "volvo_ex30_ota",
+     "q": "make sure that there is approximately 50% battery charge remaining"
+    },
+    {
+     "t": "确认后仍可取消",
+     "src": "volvo_ex30_ota",
+     "q": "You can cancel the installation after confirming it if you change your mind about installing the update."
+    },
+    {
+     "t": "最多预约 24 小时后",
+     "src": "volvo_ex30_ota",
+     "q": "The maximum amount of time you can schedule an update for is 24 hours."
+    },
+    {
+     "t": "严重失败：别开车，叫道路救援",
+     "src": "volvo_ex30_ota",
+     "q": "If there is a critical update failure, avoid driving the vehicle and call roadside assistance"
+    },
+    {
+     "t": "装完后 App 里可能显示离线",
+     "src": "volvo_ex30_ota",
+     "q": "your vehicle may appear as offline in the Volvo Cars app"
+    },
+    {
+     "t": "降低警报灵敏度时不能安装",
+     "src": "volvo_ex30_ota",
+     "q": "You can't install software updates while the reduced alarm sensitivity setting is active."
+    }
+   ],
+   "hl": "通知只在 P 挡 + 解开安全带时出现，行驶中不打扰。",
+   "issue": "同意 OTA 只能在手机上做，没装 App 的车主会一直收不到（判断）。",
+   "fix": "车机上至少给一个「去手机开启」的说明入口（建议）。"
+  },
+  "ps2.ota": {
+   "steps": [
+    {
+     "a": "有更新时出现在通知视图",
+     "kind": "auto",
+     "src": "polestar2_ota",
+     "q": "When a software update is available, it will be shown in the Notifications view"
+    },
+    {
+     "a": "行驶时后台用蜂窝网络下载",
+     "kind": "auto",
+     "src": "polestar2_ota",
+     "q": "The download will take place in the background via the cellular network when the vehicle is running."
+    },
+    {
+     "a": "打开通知，按中控屏提示操作",
+     "kind": "tap",
+     "src": "polestar2_ota",
+     "q": "Open the notification and follow the instructions in the center display."
+    },
+    {
+     "a": "下车、关门、锁车后开始安装",
+     "kind": "tap",
+     "src": "polestar2_ota",
+     "q": "Exit the vehicle, close all doors and lock the vehicle."
+    },
+    {
+     "a": "安装最长 90 分钟",
+     "kind": "wait",
+     "src": "polestar2_ota",
+     "q": "Installation may take up to 90 minutes."
+    }
+   ],
+   "voice": null,
+   "exc": [
+    {
+     "t": "熄火后下载下次启动自动续传",
+     "src": "polestar2_ota",
+     "q": "If the vehicle is switched off during the download, it will resume automatically the next time the vehicle is started."
+    },
+    {
+     "t": "电量至少 40%",
+     "src": "polestar2_ota",
+     "q": "Make sure the vehicle has a charge level of at least 40%."
+    },
+    {
+     "t": "几分钟内不锁车就取消安装",
+     "src": "polestar2_ota",
+     "q": "The vehicle must be locked within a few minutes or installation will be canceled."
+    },
+    {
+     "t": "安装期间车辆锁定、功能不可用",
+     "src": "polestar2_ota",
+     "q": "During this time, the vehicle is locked and its functions are not available."
+    },
+    {
+     "t": "快充时不要安装",
+     "src": "polestar2_ota",
+     "q": "Do not install new software when the vehicle is plugged in for rapid charging."
+    },
+    {
+     "t": "安装中进车要用机械钥匙",
+     "src": "polestar2_ota",
+     "q": "If you need to get into the vehicle while installation is in progress, you must use the key blade."
+    },
+    {
+     "t": "可立即安装或稍后提醒",
+     "src": "polestar2_ota",
+     "q": "You can choose to install the update immediately or be reminded again at a later time."
+    }
+   ],
+   "hl": "下载中断自动续传，锁车超时自动取消，失败路径写得细。",
+   "issue": "「锁车后才开始」需要用户理解车外等待 90 分钟（判断）。",
+   "fix": "安装前给剩余时间和可否用车的明确倒计时（建议）。"
+  },
+  "demo.nav": {
+   "steps": [
+    {
+     "a": "点首页搜索框",
+     "kind": "tap",
+     "src": null,
+     "q": null
+    },
+    {
+     "a": "语音或手写输入",
+     "kind": "type",
+     "src": null,
+     "q": null,
+     "glances": 3
+    },
+    {
+     "a": "确认路线",
+     "kind": "tap",
+     "src": null,
+     "q": null
+    }
+   ],
+   "voice": [
+    {
+     "t": "示例：有语音入口",
+     "src": null,
+     "q": null
+    }
+   ],
+   "exc": [
+    {
+     "t": "示例：失败可回退",
+     "src": null,
+     "q": null
+    }
+   ],
+   "hl": "示例数据",
+   "issue": "示例数据",
+   "fix": "示例数据",
+   "demo": true
+  },
+  "demo.climate": {
+   "steps": [
+    {
+     "a": "实体旋钮调温度",
+     "kind": "physical",
+     "src": null,
+     "q": null
+    }
+   ],
+   "voice": [
+    {
+     "t": "示例：有语音入口",
+     "src": null,
+     "q": null
+    }
+   ],
+   "exc": [
+    {
+     "t": "示例：失败可回退",
+     "src": null,
+     "q": null
+    }
+   ],
+   "hl": "示例数据",
+   "issue": "示例数据",
+   "fix": "示例数据",
+   "demo": true
+  },
+  "demo.voice": {
+   "steps": [
+    {
+     "a": "说唤醒词",
+     "kind": "voice",
+     "src": null,
+     "q": null
+    },
+    {
+     "a": "说需求",
+     "kind": "voice",
+     "src": null,
+     "q": null
+    }
+   ],
+   "voice": [
+    {
+     "t": "示例：有语音入口",
+     "src": null,
+     "q": null
+    }
+   ],
+   "exc": [
+    {
+     "t": "示例：失败可回退",
+     "src": null,
+     "q": null
+    }
+   ],
+   "hl": "示例数据",
+   "issue": "示例数据",
+   "fix": "示例数据",
+   "demo": true
+  },
+  "demo.park": {
+   "steps": [
+    {
+     "a": "挂倒挡自动开",
+     "kind": "auto",
+     "src": null,
+     "q": null
+    }
+   ],
+   "voice": null,
+   "exc": [
+    {
+     "t": "示例：失败可回退",
+     "src": null,
+     "q": null
+    }
+   ],
+   "hl": "示例数据",
+   "issue": "示例数据",
+   "fix": "示例数据",
+   "demo": true
+  },
+  "demo.ota": {
+   "steps": [
+    {
+     "a": "驻车时弹出通知",
+     "kind": "auto",
+     "src": null,
+     "q": null
+    },
+    {
+     "a": "点「今晚安装」",
+     "kind": "tap",
+     "src": null,
+     "q": null
+    }
+   ],
+   "voice": null,
+   "exc": [
+    {
+     "t": "示例：失败可回退",
+     "src": null,
+     "q": null
+    }
+   ],
+   "hl": "示例数据",
+   "issue": "示例数据",
+   "fix": "示例数据",
+   "demo": true
+  }
+ },
+ "regs": [
+  {
+   "id": "nhtsa",
+   "name": "NHTSA 视觉-手动分心指南（2013）",
+   "src": "nhtsa2013",
+   "q": "A mean eye glance duration away from the roadway of 2 seconds or less; 85 percent of eye glance durations away from the roadway being 2 seconds or less; and a cumulative time spent glancing away from the roadway of 12 seconds or less.",
+   "zh": "单次视线离路平均 ≤2 秒，85% 的单次 ≤2 秒，累计 ≤12 秒（文中为提案版的表述）。"
+  },
+  {
+   "id": "nhtsa6s",
+   "name": "NHTSA：2 秒 / 6 秒窗口",
+   "src": "nhtsa2013",
+   "q": "When drivers glance away from the forward roadway for greater than 2.0 seconds out of a 6-second period, their risk of an unsafe event substantially increases relative to the baseline.",
+   "zh": "6 秒内视线离路超过 2 秒，风险明显上升。"
+  },
+  {
+   "id": "ncap",
+   "name": "Euro NCAP 2026 驾驶控制件",
+   "src": "euroncap_buttons",
+   "q": "indicators, windscreen wipers and washer, hazard warning lights, horn and eCall emergency button – should be operated by a direct physical input",
+   "zh": "转向灯、雨刮与喷水、危险警示灯、喇叭、eCall 应有直接的物理输入。"
+  },
+  {
+   "id": "gb4094",
+   "name": "GB 4094 修订征求意见稿（2026-02 报道）",
+   "src": "xinhua_physical2026",
+   "q": "转向信号灯开启/关闭、车窗升降、组合驾驶辅助系统激活等应装备实体操纵件",
+   "zh": "征求意见稿：转向灯、车窗、组合驾驶辅助激活等应有实体操纵件（尚未定稿）。"
+  },
+  {
+   "id": "miit",
+   "name": "工信部 市场监管总局 OTA 管理通知（2025-02-25）",
+   "src": "miit_ota2025",
+   "q": "企业实施OTA升级活动，应当按要求向工业和信息化部、市场监管总局备案",
+   "zh": "OTA 升级需备案；涉及主要技术参数变更的，要先取得变更许可。"
+  }
+ ]
+}

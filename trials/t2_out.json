@@ -1,0 +1,21 @@
+{
+ "satori": "0.66.1",
+ "steps": [],
+ "ttc": "Error: Unsupported OpenType signature ttcf",
+ "grid": "ok",
+ "summary": {
+  "edgePxV1": 5216,
+  "edgePxV2": 0,
+  "ttcAccepted": false,
+  "gridAccepted": true,
+  "firstRenderMs": 33,
+  "warmRenderMs": 31,
+  "svgKB": 261,
+  "pathCount": 82,
+  "hasTextElements": false,
+  "scores": [
+   "Volvo EX30 20",
+   "Polestar 2 59"
+  ]
+ }
+}

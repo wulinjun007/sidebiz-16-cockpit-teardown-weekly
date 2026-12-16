@@ -1,0 +1,970 @@
+{
+ "ledger": {
+  "euroncap_buttons": {
+   "url": "https://www.euroncap.com/press-media/buttons-are-back-for-basic-functions-euro-ncap-confirms-in-testing/",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "2eb38c1a919edb85",
+   "fresh_ok": true,
+   "fresh_chars": 6354,
+   "fresh_sha256": "c001a28304d824c2",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.02,
+   "err": ""
+  },
+  "miit_ota2025": {
+   "url": "https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2025/art_fa604619ed45484386f37422d01f5527.html",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "adba3ff9c8ee55df",
+   "fresh_ok": true,
+   "fresh_chars": 2908,
+   "fresh_sha256": "4b23082197bc26ed",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.01,
+   "err": ""
+  },
+  "nhtsa2013": {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-26/html/2013-09883.htm",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "361e0ee69b46291f",
+   "fresh_ok": true,
+   "fresh_chars": 587822,
+   "fresh_sha256": "65164e09b7d7264c",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.09,
+   "err": ""
+  },
+  "polestar2_dest": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/49636e6a248563c6c0a801511acaab51/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "3660ef4fa0a430be",
+   "fresh_ok": true,
+   "fresh_chars": 1125,
+   "fresh_sha256": "63fc2c1699d87e74",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_display": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/a6dfe2b04f68a300c0a801513be5b1fd/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "9d5f7047095ee717",
+   "fresh_ok": true,
+   "fresh_chars": 1245,
+   "fresh_sha256": "5fcb2c48b6462b44",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_ota": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/c9f9917101668733c0a80151002146eb/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "91e98eeb6d066965",
+   "fresh_ok": true,
+   "fresh_chars": 3414,
+   "fresh_sha256": "4d952d1a1ca9f3dd",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_park": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/6852bddf58336088c0a801517907c75f/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "abc499fe365ca2a9",
+   "fresh_ok": true,
+   "fresh_chars": 1004,
+   "fresh_sha256": "ffd6f3edf2f35300",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_voice": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/6d163814fe944a42c0a801514b8487a7",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "c01c2004ab5f504f",
+   "fresh_ok": true,
+   "fresh_chars": 1049,
+   "fresh_sha256": "fb7679e121425c16",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "volvo_ex30_climate": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/d6cfcf50d422fa2ac0a8cc37796a4b5f-901bd190cd549f28c0a8b04a0bebbcbd-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "e54f0ba5d532da6b",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_dest": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/7cf00c40ce8d4ea2c0a8b04a1e1bd3e2-3827d43fc070c05bc0a8b09725e46443-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "d535885c2bcb4f56",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_ota": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-4086f4b55541cb54c0a8b097110c7c13-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "68a8b138c28c8948",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_park": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-9577f437b31ec8fec0a8b05d7ad126ba-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "4bb147703c837426",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_voice": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/c1772633d3b95aacc0a8cc37250ab5bd-d30d299be1971d06c0a8cc537088051d-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "ad8a90c6d7562e27",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "xinhua_physical2026": {
+   "url": "https://www.news.cn/fortune/20260215/8b727ede9b294fd685e28b8b84f4edaa/c.html",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "8f42f6f94620e557",
+   "fresh_ok": true,
+   "fresh_chars": 371,
+   "fresh_sha256": "b795a9dd88cb0fc5",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.01,
+   "err": ""
+  }
+ },
+ "quotes": [
+  {
+   "rec": "ex30.nav",
+   "grp": "steps",
+   "src": "volvo_ex30_dest",
+   "q": "Press the app library symbol in the bottom bar and open Google Maps.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.nav",
+   "grp": "steps",
+   "src": "volvo_ex30_dest",
+   "q": "Press the app library symbol in the bottom bar and open Google Maps.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.nav",
+   "grp": "steps",
+   "src": "volvo_ex30_dest",
+   "q": "Enter an address or destination in the search field.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.nav",
+   "grp": "steps",
+   "src": "volvo_ex30_dest",
+   "q": "Select your preferred route.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.nav",
+   "grp": "steps",
+   "src": "volvo_ex30_dest",
+   "q": "Select start.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.nav",
+   "grp": "voice",
+   "src": "volvo_ex30_dest",
+   "q": "Find your destination using the search field or a voice command.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.nav",
+   "grp": "voice",
+   "src": "volvo_ex30_voice",
+   "q": "pressing the microphone button on the right-hand side of the steering wheel",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "steps",
+   "src": "polestar2_dest",
+   "q": "Open Maps in Home view or App view",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "steps",
+   "src": "polestar2_dest",
+   "q": "Enter an address or location in the search field.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "steps",
+   "src": "polestar2_dest",
+   "q": "A route is suggested and shown in blue on the map.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "steps",
+   "src": "polestar2_dest",
+   "q": "Instructions in the instrument panel and voice guidance",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "branch",
+   "src": "polestar2_dest",
+   "q": "tap the icon for route overview and select an alternative route",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "voice",
+   "src": "polestar2_dest",
+   "q": "Maps can also be voice-controlled using Google Gemini",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "will notify the user that it did not understand the instructions",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "Poor connection may restrict the number of functions available.",
+   "in_saved": true,
+   "in_fresh": false,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "exc",
+   "src": "polestar2_voice",
+   "q": "Poor connection may restrict the number of functions available.",
+   "in_saved": true,
+   "in_fresh": false,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.nav",
+   "grp": "exc",
+   "src": "polestar2_dest",
+   "q": "Availability, design and functionality may change or vary.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ex30.climate",
+   "grp": "steps",
+   "src": "volvo_ex30_climate",
+   "q": "Press the fan symbol in the bottom bar and go to Climate.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.climate",
+   "grp": "steps",
+   "src": "volvo_ex30_climate",
+   "q": "Select Manual.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.climate",
+   "grp": "steps",
+   "src": "volvo_ex30_climate",
+   "q": "Choose your preferred airflow direction and the fan power level.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.climate",
+   "grp": "steps",
+   "src": "volvo_ex30_climate",
+   "q": "Choose your preferred airflow direction and the fan power level.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ps2.climate",
+   "grp": "steps",
+   "src": "polestar2_display",
+   "q": "drag the control to the desired temperature",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.climate",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "use your voice to control a range of functions, e.g. the climate control system",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.climate",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "will notify the user that it did not understand the instructions",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.climate",
+   "grp": "exc",
+   "src": "polestar2_display",
+   "q": "Wearing gloves can limit or prevent touchscreen response.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "steps",
+   "src": "volvo_ex30_voice",
+   "q": "Say \"Ok Google\" or \"Hey Google\" to activate Google Assistant.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "steps",
+   "src": "volvo_ex30_voice",
+   "q": "The assistant confirms that it's listening.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "steps",
+   "src": "volvo_ex30_voice",
+   "q": "Speak or give instructions to the digital assistant using everyday phrases.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "voice",
+   "src": "volvo_ex30_voice",
+   "q": "Say \"Ok Google\" or \"Hey Google\" to activate Google Assistant.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "voice",
+   "src": "volvo_ex30_voice",
+   "q": "pressing the microphone button on the right-hand side of the steering wheel",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "voice",
+   "src": "volvo_ex30_voice",
+   "q": "just speak or give instructions to it using everyday phrases",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "voice",
+   "src": "volvo_ex30_voice",
+   "q": "Google Assistant isn't available in every language yet.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "exc",
+   "src": "volvo_ex30_voice",
+   "q": "Google Assistant isn't available in every language yet.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.voice",
+   "grp": "exc",
+   "src": "volvo_ex30_voice",
+   "q": "more personalized when the vehicle is online",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ps2.voice",
+   "grp": "steps",
+   "src": "polestar2_voice",
+   "q": "The Assistant understands natural speech, i.e., no knowledge of specific command",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.voice",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "no knowledge of specific commands is needed",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.voice",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "will notify the user that it did not understand the instructions",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.voice",
+   "grp": "voice",
+   "src": "polestar2_voice",
+   "q": "Poor connection may restrict the number of functions available.",
+   "in_saved": true,
+   "in_fresh": false,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.voice",
+   "grp": "exc",
+   "src": "polestar2_voice",
+   "q": "Poor connection may restrict the number of functions available.",
+   "in_saved": true,
+   "in_fresh": false,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.voice",
+   "grp": "exc",
+   "src": "polestar2_voice",
+   "q": "Requires Internet connection.",
+   "in_saved": true,
+   "in_fresh": false,
+   "in_baseline": false,
+   "in_html": true
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "steps",
+   "src": "volvo_ex30_park",
+   "q": "The parking view often appears automatically when you slow down to park",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "branch",
+   "src": "volvo_ex30_park",
+   "q": "Find the camera app in the contextual bar to open the parking view.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "branch",
+   "src": "volvo_ex30_park",
+   "q": "You can adjust the 3D view by changing the angle using your fingers.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "branch",
+   "src": "volvo_ex30_park",
+   "q": "You can always recenter the view by pressing the 3D view symbol.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "exc",
+   "src": "volvo_ex30_park",
+   "q": "The parking view closes automatically when you are parked or driving above a cer",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "exc",
+   "src": "volvo_ex30_park",
+   "q": "These alerts escalate the closer you are to a detected obstacle.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "exc",
+   "src": "volvo_ex30_park",
+   "q": "The vehicle's obstacle and distance detection capabilities have limitations.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "exc",
+   "src": "volvo_ex30_park",
+   "q": "The availability of certain features depends on your gear selection.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.park",
+   "grp": "exc",
+   "src": "volvo_ex30_park",
+   "q": "You can turn the parking support sounds off by pressing the mute button",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ps2.park",
+   "grp": "steps",
+   "src": "polestar2_park",
+   "q": "automatically activated when reverse gear is engaged",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.park",
+   "grp": "branch",
+   "src": "polestar2_park",
+   "q": "Activate the Park Assist Camera using this button in the top section of the cent",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.park",
+   "grp": "branch",
+   "src": "polestar2_park",
+   "q": "The screen will then display a 360° view.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.park",
+   "grp": "exc",
+   "src": "polestar2_park",
+   "q": "Illuminated button indicator light – the function is activated.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "steps",
+   "src": "volvo_ex30_ota",
+   "q": "You cannot enable updates or consent to them via the vehicle display.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "steps",
+   "src": "volvo_ex30_ota",
+   "q": "the vehicle will automatically download the updates and tell you when they can b",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "steps",
+   "src": "volvo_ex30_ota",
+   "q": "The notification only appears in the display when you put the vehicle into P and",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "steps",
+   "src": "volvo_ex30_ota",
+   "q": "You need to start the installation yourself",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "steps",
+   "src": "volvo_ex30_ota",
+   "q": "You can't access or use your vehicle while a software update is installing.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "exc",
+   "src": "volvo_ex30_ota",
+   "q": "make sure that there is approximately 50% battery charge remaining",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "exc",
+   "src": "volvo_ex30_ota",
+   "q": "You can cancel the installation after confirming it if you change your mind abou",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "exc",
+   "src": "volvo_ex30_ota",
+   "q": "The maximum amount of time you can schedule an update for is 24 hours.",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "exc",
+   "src": "volvo_ex30_ota",
+   "q": "If there is a critical update failure, avoid driving the vehicle and call roadsi",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "exc",
+   "src": "volvo_ex30_ota",
+   "q": "your vehicle may appear as offline in the Volvo Cars app",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ex30.ota",
+   "grp": "exc",
+   "src": "volvo_ex30_ota",
+   "q": "You can't install software updates while the reduced alarm sensitivity setting i",
+   "in_saved": true,
+   "in_fresh": null,
+   "in_baseline": null,
+   "in_html": null
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "steps",
+   "src": "polestar2_ota",
+   "q": "When a software update is available, it will be shown in the Notifications view",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "steps",
+   "src": "polestar2_ota",
+   "q": "The download will take place in the background via the cellular network when the",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "steps",
+   "src": "polestar2_ota",
+   "q": "Open the notification and follow the instructions in the center display.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "steps",
+   "src": "polestar2_ota",
+   "q": "Exit the vehicle, close all doors and lock the vehicle.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "steps",
+   "src": "polestar2_ota",
+   "q": "Installation may take up to 90 minutes.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": false
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "If the vehicle is switched off during the download, it will resume automatically",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "Make sure the vehicle has a charge level of at least 40%.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": false
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "The vehicle must be locked within a few minutes or installation will be canceled",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "During this time, the vehicle is locked and its functions are not available.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "Do not install new software when the vehicle is plugged in for rapid charging.",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "If you need to get into the vehicle while installation is in progress, you must ",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "ps2.ota",
+   "grp": "exc",
+   "src": "polestar2_ota",
+   "q": "You can choose to install the update immediately or be reminded again at a later",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "regs",
+   "grp": "nhtsa",
+   "src": "nhtsa2013",
+   "q": "A mean eye glance duration away from the roadway of 2 seconds or less; 85 percen",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "regs",
+   "grp": "nhtsa6s",
+   "src": "nhtsa2013",
+   "q": "When drivers glance away from the forward roadway for greater than 2.0 seconds o",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "regs",
+   "grp": "ncap",
+   "src": "euroncap_buttons",
+   "q": "indicators, windscreen wipers and washer, hazard warning lights, horn and eCall ",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "regs",
+   "grp": "gb4094",
+   "src": "xinhua_physical2026",
+   "q": "转向信号灯开启/关闭、车窗升降、组合驾驶辅助系统激活等应装备实体操纵件",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  },
+  {
+   "rec": "regs",
+   "grp": "miit",
+   "src": "miit_ota2025",
+   "q": "企业实施OTA升级活动，应当按要求向工业和信息化部、市场监管总局备案",
+   "in_saved": true,
+   "in_fresh": true,
+   "in_baseline": true,
+   "in_html": true
+  }
+ ]
+}

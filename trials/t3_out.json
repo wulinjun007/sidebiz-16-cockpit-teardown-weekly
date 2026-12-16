@@ -1,0 +1,198 @@
+{
+ "summary": {
+  "note": "trafilatura.fetch_url 在本机 4 次调用均返回 None；改用 curl -L 抓 HTML 后用 trafilatura.extract 抽正文",
+  "sources": 14,
+  "fresh_ok": 9,
+  "quotes": 81,
+  "in_saved": 81,
+  "in_fresh": 36,
+  "fresh_checked": 41,
+  "in_baseline": 40,
+  "in_any_fresh": 41,
+  "in_html": 39,
+  "lost_by_extract": [
+   "Poor connection may restrict the number of functions available.",
+   "Requires Internet connection."
+  ],
+  "lost_by_extract_but_in_html": 5,
+  "missing_saved": [],
+  "not_found_anywhere_fresh": [
+   {
+    "rec": "ps2.ota",
+    "grp": "steps",
+    "src": "polestar2_ota",
+    "q": "Installation may take up to 90 minutes.",
+    "in_saved": true,
+    "in_fresh": true,
+    "in_baseline": true,
+    "in_html": false
+   },
+   {
+    "rec": "ps2.ota",
+    "grp": "exc",
+    "src": "polestar2_ota",
+    "q": "Make sure the vehicle has a charge level of at least 40%.",
+    "in_saved": true,
+    "in_fresh": true,
+    "in_baseline": true,
+    "in_html": false
+   }
+  ]
+ },
+ "ledger": {
+  "euroncap_buttons": {
+   "url": "https://www.euroncap.com/press-media/buttons-are-back-for-basic-functions-euro-ncap-confirms-in-testing/",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "2eb38c1a919edb85",
+   "fresh_ok": true,
+   "fresh_chars": 6354,
+   "fresh_sha256": "c001a28304d824c2",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.02,
+   "err": ""
+  },
+  "miit_ota2025": {
+   "url": "https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2025/art_fa604619ed45484386f37422d01f5527.html",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "adba3ff9c8ee55df",
+   "fresh_ok": true,
+   "fresh_chars": 2908,
+   "fresh_sha256": "4b23082197bc26ed",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.01,
+   "err": ""
+  },
+  "nhtsa2013": {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-26/html/2013-09883.htm",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "361e0ee69b46291f",
+   "fresh_ok": true,
+   "fresh_chars": 587822,
+   "fresh_sha256": "65164e09b7d7264c",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.09,
+   "err": ""
+  },
+  "polestar2_dest": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/49636e6a248563c6c0a801511acaab51/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "3660ef4fa0a430be",
+   "fresh_ok": true,
+   "fresh_chars": 1125,
+   "fresh_sha256": "63fc2c1699d87e74",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_display": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/a6dfe2b04f68a300c0a801513be5b1fd/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "9d5f7047095ee717",
+   "fresh_ok": true,
+   "fresh_chars": 1245,
+   "fresh_sha256": "5fcb2c48b6462b44",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_ota": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/c9f9917101668733c0a80151002146eb/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "91e98eeb6d066965",
+   "fresh_ok": true,
+   "fresh_chars": 3414,
+   "fresh_sha256": "4d952d1a1ca9f3dd",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_park": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/6852bddf58336088c0a801517907c75f/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "abc499fe365ca2a9",
+   "fresh_ok": true,
+   "fresh_chars": 1004,
+   "fresh_sha256": "ffd6f3edf2f35300",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "polestar2_voice": {
+   "url": "https://www.polestar.com/us/manual/polestar-2/2025/article/6d163814fe944a42c0a801514b8487a7",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "c01c2004ab5f504f",
+   "fresh_ok": true,
+   "fresh_chars": 1049,
+   "fresh_sha256": "fb7679e121425c16",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.03,
+   "err": ""
+  },
+  "volvo_ex30_climate": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/d6cfcf50d422fa2ac0a8cc37796a4b5f-901bd190cd549f28c0a8b04a0bebbcbd-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "e54f0ba5d532da6b",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_dest": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/7cf00c40ce8d4ea2c0a8b04a1e1bd3e2-3827d43fc070c05bc0a8b09725e46443-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "d535885c2bcb4f56",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_ota": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-4086f4b55541cb54c0a8b097110c7c13-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "68a8b138c28c8948",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_park": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-9577f437b31ec8fec0a8b05d7ad126ba-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "4bb147703c837426",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "volvo_ex30_voice": {
+   "url": "https://www.volvocars.com/us/support/car/ex30/article/c1772633d3b95aacc0a8cc37250ab5bd-d30d299be1971d06c0a8cc537088051d-8664b2fa77a7e089c0a8296870d1a409/",
+   "saved_access": "2026-12-17 07:24",
+   "saved_sha256": "ad8a90c6d7562e27",
+   "fresh_ok": false,
+   "fresh_chars": 0,
+   "fresh_sha256": null,
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.0,
+   "err": "curl 未取到正文（HTTP 403 或过小）"
+  },
+  "xinhua_physical2026": {
+   "url": "https://www.news.cn/fortune/20260215/8b727ede9b294fd685e28b8b84f4edaa/c.html",
+   "saved_access": "2026-12-17 07:23",
+   "saved_sha256": "8f42f6f94620e557",
+   "fresh_ok": true,
+   "fresh_chars": 371,
+   "fresh_sha256": "b795a9dd88cb0fc5",
+   "fresh_at": "2026-12-17 07:32",
+   "fetch_sec": 0.01,
+   "err": ""
+  }
+ }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="vercel/satori 在拆解周刊中的位置" font-family="PingFang SC,Noto Sans SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<rect width="720" height="300" fill="#f4f2ec"/>
+<rect x="0" y="0" width="720" height="48" fill="#2b2c2e"/>
+<line x1="0" y1="44" x2="720" y2="44" stroke="#f2c230" stroke-width="4" stroke-dasharray="22 14"/>
+<rect x="14" y="10" width="44" height="26" rx="4" fill="#f4f2ec"/><text x="36" y="28" fill="#1d1e20" font-size="14" font-weight="700" text-anchor="middle" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">03</text>
+<text x="70" y="29" fill="#f4f2ec" font-size="15" font-weight="700" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">vercel/satori</text>
+<text x="706" y="29" fill="#cfccc4" font-size="12" text-anchor="end" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">a04f312 · 2026-12-16</text>
+<rect x="18" y="66" width="156" height="104" fill="#fff" stroke="#1d1e20" stroke-width="1.5" rx="6"/>
+<rect x="18" y="66" width="156" height="22" fill="#1f5c3d" rx="6"/><rect x="18" y="80" width="156" height="8" fill="#1f5c3d"/>
+<text x="28" y="82" fill="#fff" font-size="12" font-weight="700">1 采集</text>
+<text x="28" y="108" fill="#1d1e20" font-size="12">—</text>
+<path d="M177 118 l12 0 m-5 -5 l5 5 l-5 5" stroke="#1d1e20" fill="none" stroke-width="1.6"/>
+<rect x="194" y="66" width="156" height="104" fill="#fff" stroke="#1d1e20" stroke-width="1.5" rx="6"/>
+<rect x="194" y="66" width="156" height="22" fill="#1f5c3d" rx="6"/><rect x="194" y="80" width="156" height="8" fill="#1f5c3d"/>
+<text x="204" y="82" fill="#fff" font-size="12" font-weight="700">2 拆解</text>
+<text x="204" y="108" fill="#1d1e20" font-size="12">—</text>
+<path d="M353 118 l12 0 m-5 -5 l5 5 l-5 5" stroke="#1d1e20" fill="none" stroke-width="1.6"/>
+<rect x="370" y="66" width="156" height="104" fill="#fff" stroke="#1d1e20" stroke-width="1.5" rx="6"/>
+<rect x="370" y="66" width="156" height="22" fill="#1f5c3d" rx="6"/><rect x="370" y="80" width="156" height="8" fill="#1f5c3d"/>
+<text x="380" y="82" fill="#fff" font-size="12" font-weight="700">3 可视化</text>
+<text x="380" y="108" fill="#1d1e20" font-size="12">评分卡排版</text>
+<path d="M529 118 l12 0 m-5 -5 l5 5 l-5 5" stroke="#1d1e20" fill="none" stroke-width="1.6"/>
+<rect x="546" y="66" width="156" height="104" fill="#fff" stroke="#1d1e20" stroke-width="1.5" rx="6"/>
+<rect x="546" y="66" width="156" height="22" fill="#1f5c3d" rx="6"/><rect x="546" y="80" width="156" height="8" fill="#1f5c3d"/>
+<text x="556" y="82" fill="#fff" font-size="12" font-weight="700">4 发布</text>
+<text x="556" y="108" fill="#1d1e20" font-size="12">小红书图</text>
+<rect x="18" y="184" width="38" height="22" fill="#f2c230" rx="2"/>
+<text x="25" y="199" fill="#1d1e20" font-size="12" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">卡片</text>
+<rect x="64" y="184" width="36" height="22" fill="#f2c230" rx="2"/>
+<text x="71" y="199" fill="#1d1e20" font-size="12" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">SVG</text>
+<rect x="108.2" y="184" width="66" height="22" fill="#f2c230" rx="2"/>
+<text x="115.2" y="199" fill="#1d1e20" font-size="12" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">MPL-2.0</text>
+<text x="18" y="232" fill="#5b5c5f" font-size="11">适配 33/40</text>
+<rect x="18" y="240" width="120" height="8" fill="#dedbd3"/><rect x="18" y="240" width="99" height="8" fill="#2b2c2e"/>
+<text x="158" y="232" fill="#5b5c5f" font-size="11">协同 25/30</text>
+<rect x="158" y="240" width="120" height="8" fill="#dedbd3"/><rect x="158" y="240" width="100" height="8" fill="#2b2c2e"/>
+<text x="298" y="232" fill="#5b5c5f" font-size="11">追踪 16/20</text>
+<rect x="298" y="240" width="120" height="8" fill="#dedbd3"/><rect x="298" y="240" width="96" height="8" fill="#2b2c2e"/>
+<text x="438" y="232" fill="#5b5c5f" font-size="11">维护 8/10</text>
+<rect x="438" y="240" width="120" height="8" fill="#dedbd3"/><rect x="438" y="240" width="96" height="8" fill="#2b2c2e"/>
+<text x="590" y="250" fill="#1d1e20" font-size="26" font-weight="700" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">82</text>
+<rect x="560" y="262" width="142" height="26" fill="#2f6b3a" rx="13"/>
+<text x="631" y="280" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">实测通过</text>
+<text x="18" y="282" fill="#5b5c5f" font-size="11">★14,300 · MPL-2.0</text>
+</svg>

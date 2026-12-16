@@ -1,0 +1,36 @@
+# -*- coding: utf-8 -*-
+# (name, 适配/40, 协同/30, 追踪/20, 维护/10, 状态, 核心机制, 能借给周刊什么, 四段位置, 证据, 试跑指令, 标签, 许可备注)
+R = [
+("mermaid-js/mermaid",37,27,17,9,"实测通过","用文本描述流程图，浏览器端渲染成 SVG","每期的交互流程图存成文本，Notion / GitHub / Obsidian 都能直接显示，改一步只改一行","采集：— / 拆解：步骤转成 flowchart 文本 / 可视化：渲染 SVG / 发布：Markdown 里的 mermaid 代码块","t1：页面生成的 15 段流程图文本全部渲染成功，节点数 15/15 与数据一致，77 个标签无超框；不清洗括号和引号的反向对照报语法错误","cd trials && node t1_mermaid.mjs",["flowchart","SVG","MIT"],""),
+("adbar/trafilatura",35,26,18,9,"实测通过","从网页 HTML 里抽正文，去掉导航和页脚","来源账本：每条引文回到原网页再核一次，记录访问时间和内容哈希","采集：抽正文 + 哈希 / 拆解：引文回查 / 可视化：— / 发布：来源列表","t3：81 条引文在保存副本里全部找到；9 个可重新抓取的来源里 41/41 条找到，但只靠抽正文会漏掉 5 条（提示框和脚注里的「信号差」「需要联网」）","cd trials && .venv/bin/python t3_ledger.py",["正文抽取","哈希","Apache-2.0"],""),
+("vercel/satori",33,25,16,8,"实测通过","把 HTML/CSS 子集排版成 SVG，文字转成路径","拆解卡（1080×1440）按数据自动出图，每期换数据不换版式","采集：— / 拆解：— / 可视化：评分卡排版 / 发布：小红书图","t2：拆解卡首次渲染 33 ms、261 KB；直接喂 TTC 字体报错（Unsupported OpenType signature ttcf），从 TTC 取出 SC 字面后通过；默认盒模型让右侧溢出，改 border-box 后右边缘溢出像素 5216 → 0","cd trials && .venv/bin/python t2_font.py && node t2_satori.mjs",["卡片","SVG","MPL-2.0"],"MPL-2.0：改了 satori 源码要公开改动的文件；只调用不受影响"),
+("statelyai/xstate",32,24,16,9,"源码或文档可见","用状态机和状态图描述交互，可检查不可达状态","把 OTA、语音这类多状态流程写成状态机，自动列出没有出口的状态","采集：— / 拆解：状态与转移建模 / 可视化：状态图 / 发布：—","README 与文档：v5 的 createMachine / createActor；本次未跑。拆解里的「异常态」目前是清单，下一步可改成状态机","npm i xstate && node -e \"require('xstate')\"",["状态机","MIT"],""),
+("dgtlmoon/changedetection.io",31,22,17,8,"源码或文档可见","定时抓网页、比对差异、变化时通知","盯住各车手册和支持页，页面改版时提醒重新核对对应条目","采集：定时抓取 / 拆解：差异提示 / 可视化：— / 发布：更正通知","README：支持 CSS/XPath 过滤、浏览器步骤和多种通知；本次未部署（需要常驻服务）。Volvo 支持页对 curl 返回 403，部署时要用浏览器抓取模式","docker compose up -d",["监控","diff","Apache-2.0"],""),
+("ArchiveBox/ArchiveBox",29,20,18,8,"源码或文档可见","把网页存成 HTML / PDF / 截图等多种本地副本","给每条来源存一份当时的快照，手册改了也能说明「写稿时原文是这样」","采集：快照 / 拆解：— / 可视化：— / 发布：引用存档","README：archivebox add URL；本次用 webFetch 文本副本 + curl HTML 代替，未装","pip install archivebox && archivebox init && archivebox add URL",["存档","MIT"],"快照只能自用备查，不能把别人的页面或截图转发出去"),
+("COVESA/vehicle_signal_specification",30,20,14,8,"源码或文档可见","用统一的树状命名描述车辆信号（如 Vehicle.Cabin.HVAC）","拆解时状态和功能用统一名字，不同车型才好对比","采集：— / 拆解：状态命名 / 可视化：— / 发布：附录词表","仓库含 .vspec 规范文件；本次只读了目录结构，未跑工具","git clone https://github.com/COVESA/vehicle_signal_specification",["车辆信号","MPL-2.0"],""),
+("apache/echarts",27,22,14,9,"源码或文档可见","声明式图表，支持服务端渲染 SVG","多期汇总后的趋势图、雷达图","采集：— / 拆解：— / 可视化：对比图 / 发布：月度合集","文档：echarts.init(null, null, {renderer:'svg', ssr:true})；本页对比图用自绘 SVG，体积更小","npm i echarts",["图表","Apache-2.0"],""),
+("microsoft/markitdown",27,21,13,9,"源码或文档可见","把 PDF、Word、HTML 等转成 Markdown","PDF 版用户手册转成可检索文本","采集：PDF → Markdown / 拆解：检索步骤 / 可视化：— / 发布：—","已装 0.1.10 未正式评测；Volvo 和 Tesla 的整本 PDF 手册本次未下载","markitdown manual.pdf > manual.md",["PDF","MIT"],"只做个人检索，不转发手册全文"),
+("excalidraw/excalidraw",27,20,12,9,"源码或文档可见","手绘风白板，导出 SVG / PNG","自绘线框示意，避免搬运截图","采集：— / 拆解：— / 可视化：线框图 / 发布：配图","README；本次线框用自绘 SVG，未用 Excalidraw","npx @excalidraw/excalidraw（或 excalidraw.com）",["线框","MIT"],""),
+("vega/vega-lite",24,21,13,9,"源码或文档可见","用 JSON 语法描述统计图","评分数据直接画分面对比图","采集：— / 拆解：— / 可视化：分面图 / 发布：—","README；未跑","npm i vega-lite vega",["图表","BSD-3"],""),
+("zotero/zotero",26,18,15,7,"源码或文档可见","文献管理：保存来源、快照和引用格式","法规、评测和手册统一管理，导出引用","采集：保存来源 / 拆解：批注 / 可视化：— / 发布：引用列表","GitHub 许可字段显示 NOASSERTION，以仓库许可文件为准；未装","—（桌面应用）",["来源管理","见许可文件"],"许可以仓库文件为准；只当桌面工具用"),
+("jgraph/drawio",24,18,12,9,"源码或文档可见","通用流程图编辑器，文件是 XML","复杂多屏联动图手工精修","采集：— / 拆解：— / 可视化：精修流程图 / 发布：—","README；未跑","—（桌面或网页版）",["流程图","Apache-2.0"],""),
+("jackyzha0/quartz",22,18,12,9,"源码或文档可见","把 Markdown 笔记发布成带双链的静态站","往期拆解做成可检索的年度库","采集：— / 拆解：— / 可视化：— / 发布：年度库网站","README；未跑","npx quartz create",["静态站","MIT"],""),
+("squidfunk/mkdocs-material",22,18,12,9,"源码或文档可见","Markdown 文档站主题，带搜索","年度库的另一种发布方式","采集：— / 拆解：— / 可视化：— / 发布：文档站","README；未跑","pip install mkdocs-material && mkdocs new .",["文档站","MIT"],""),
+("vuejs/vitepress",21,18,12,9,"源码或文档可见","Vite 驱动的 Markdown 静态站","同上，适合前端栈","采集：— / 拆解：— / 可视化：— / 发布：文档站","README；未跑","npx vitepress init",["静态站","MIT"],""),
+("tldraw/tldraw",24,18,12,5,"源码或文档可见","可嵌入的无限画布 SDK","交互式线框（读者可拖动）","采集：— / 拆解：— / 可视化：画布 / 发布：—","GitHub 许可字段显示 NOASSERTION（自有许可），商用前要读条款；未跑","npm create tldraw@latest",["画布","自有许可"],"自有许可，商用前读条款"),
+("ggml-org/whisper.cpp",22,16,12,9,"源码或文档可见","本地语音转文字","只用于自己录的到店口述笔记或自己的讲解音频","采集：口述转文字 / 拆解：— / 可视化：— / 发布：—","README；未跑。不用于下载和转写他人视频","./build/bin/whisper-cli -m models/ggml-base.bin -f note.wav",["转写","MIT"],"只处理自己有权使用的音频"),
+("Breakthrough/PySceneDetect",18,15,12,9,"源码或文档可见","按画面变化切分视频镜头","切分自己到店拍的视频，找关键帧做自绘参考","采集：切镜头 / 拆解：定位关键帧 / 可视化：— / 发布：—","README；未跑。不处理他人视频","scenedetect -i mine.mp4 detect-adaptive list-scenes",["视频","BSD-3"],""),
+("withastro/astro",19,16,11,8,"源码或文档可见","内容站框架，按需加载交互组件","周刊官网和交互评分卡同站","采集：— / 拆解：— / 可视化：— / 发布：官网","README；未跑","npm create astro@latest",["静态站","见许可文件"],""),
+]
+EXCLUDED = {
+ "yisibl/resvg-js": "repo: 精确检索返回 Validation Failed，Stars 和许可证没核到（listCommits 可见 2026-03-26 的提交）",
+ "terrastruct/d2": "repo: 精确检索返回 Validation Failed；与 mermaid 功能重叠",
+ "cogtool/cogtool": "最新提交 2014-02-10，已多年不维护；其中按 KLM 估算操作时间的思路用在了本页的视线估算参数上",
+ "yt-dlp/yt-dlp": "用途是下载他人视频，和「不搬运他人素材」冲突",
+ "carla-simulator/carla": "驾驶仿真器，超出案头拆解周刊的范围",
+ "tesseract-ocr/tesseract": "主要用于识别截图文字；本方向不处理他人截图，手册多为 HTML",
+ "ocrmypdf/OCRmyPDF": "同上；PDF 手册已有文字层时用不到",
+ "plantuml/plantuml": "与 mermaid 重叠，且要 Java 运行时",
+ "FreshRSS/FreshRSS": "与 changedetection.io 重叠，AGPL 服务端",
+ "COVESA/vss-tools": "VSS 规范仓库已覆盖命名用途，工具链本期用不到",
+}

@@ -1,0 +1,118 @@
+{
+ "summary": {
+  "checks": 19,
+  "passed": 19,
+  "axe": {
+   "index-initial": 0,
+   "tab-md": 0,
+   "mobile-390": 0,
+   "negative-control": 1
+  }
+ },
+ "axe_detail": {
+  "index-initial": [],
+  "tab-md": [],
+  "mobile-390": [],
+  "negative-control": [
+   "button-name:1"
+  ]
+ },
+ "axe_version": "4.14.1",
+ "checks": [
+  {
+   "name": "页面无脚本错误",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "默认渲染 2 张拆解卡",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "15 条记录分数与独立手算一致",
+   "pass": true,
+   "info": "[]"
+  },
+  {
+   "name": "Markdown 含口径声明、mermaid 代码块、全部来源链接和访问时间",
+   "pass": true,
+   "info": "4 个来源"
+  },
+  {
+   "name": "资料缺口写进 Markdown",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "卡片里的原文摘录条数与数据一致",
+   "pass": true,
+   "info": "17 条"
+  },
+  {
+   "name": "下载 Markdown",
+   "pass": true,
+   "info": "cockpit-teardown-nav.md 4930 字符"
+  },
+  {
+   "name": "下载 JSON 可解析",
+   "pass": true,
+   "info": "ex30:20 ps2:59"
+  },
+  {
+   "name": "改输入看屏参数后视线分下降并出现超限提示",
+   "pass": true,
+   "info": "2 → 0"
+  },
+  {
+   "name": "填触控尺寸后该维度参与评分",
+   "pass": true,
+   "info": "[15,5]"
+  },
+  {
+   "name": "示例车机带「示例」标记",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "不选系统时给出提示",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "OTA 任务视线维度为不适用",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "方向键切换到对比图",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "三分支切换说明文字",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "「试驾」只出现在否定声明里",
+   "pass": true,
+   "info": "3 处"
+  },
+  {
+   "name": "手机 390 宽无横向溢出",
+   "pass": true,
+   "info": "scrollWidth 390"
+  },
+  {
+   "name": "axe：3 个状态 0 违规",
+   "pass": true,
+   "info": "{\"index-initial\":[],\"tab-md\":[],\"mobile-390\":[],\"negative-control\":[\"button-name:1\"]}"
+  },
+  {
+   "name": "axe 反向对照能检出无名按钮",
+   "pass": true,
+   "info": ""
+  }
+ ]
+}
