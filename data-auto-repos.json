@@ -1,0 +1,62 @@
+[
+ {
+  "archived": false,
+  "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "full_name": "commaai/openpilot",
+  "homepage": "https://comma.ai/openpilot",
+  "license": "MIT",
+  "pushed": "2026-12-17",
+  "stars": 65067,
+  "url": "https://github.com/commaai/openpilot"
+ },
+ {
+  "archived": false,
+  "desc": "🚗  A curated list of resources for learning about vehicle security and car hacking.",
+  "full_name": "jaredthecoder/awesome-vehicle-security",
+  "homepage": "",
+  "license": "CC0-1.0",
+  "pushed": "2026-05-30",
+  "stars": 4826,
+  "url": "https://github.com/jaredthecoder/awesome-vehicle-security"
+ },
+ {
+  "archived": false,
+  "desc": "a Python API for your car",
+  "full_name": "commaai/opendbc",
+  "homepage": "",
+  "license": "MIT",
+  "pushed": "2026-12-17",
+  "stars": 3671,
+  "url": "https://github.com/commaai/opendbc"
+ },
+ {
+  "archived": false,
+  "desc": "CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.",
+  "full_name": "f-io/LIVI",
+  "homepage": "https://f-io.dev/LIVI",
+  "license": "GPL-3.0",
+  "pushed": "2026-12-17",
+  "stars": 1362,
+  "url": "https://github.com/f-io/LIVI"
+ },
+ {
+  "archived": false,
+  "desc": "Development tool for CAN bus simulation",
+  "full_name": "GENIVI/CANdevStudio",
+  "homepage": "",
+  "license": "MPL-2.0",
+  "pushed": "2026-12-01",
+  "stars": 1155,
+  "url": "https://github.com/GENIVI/CANdevStudio"
+ },
+ {
+  "archived": false,
+  "desc": "Vehicle Signal Specification - standardized way to describe automotive data",
+  "full_name": "COVESA/vehicle_signal_specification",
+  "homepage": "",
+  "license": "MPL-2.0",
+  "pushed": "2026-12-01",
+  "stars": 454,
+  "url": "https://github.com/COVESA/vehicle_signal_specification"
+ }
+]
